@@ -11,6 +11,7 @@ tags:
 math: true
 image:
   path: /assets/images/softwareengineering/cover.png
+  alt: "Is Software Engineering Dying in 2026?"
 ---
 
 When I wrote this piece two years ago, it was crystal clear that this profession would undergo fundamental changes. Since then, this transformation has continued every single day, without exception.

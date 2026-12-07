@@ -7,6 +7,7 @@ tags: [Python]
 image:
  
   path: /assets/images/kiss.png
+  alt: "Simplicity in Data Science: The KISS Principle"
 ---
 
 ## Less is More

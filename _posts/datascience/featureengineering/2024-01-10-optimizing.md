@@ -10,6 +10,7 @@ tags:
 image:
  
   path: /assets/images/fast2.png
+  alt: "Optimizing DataFrame"
 
 ---
 The Setup

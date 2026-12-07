@@ -15,6 +15,7 @@ tags:
 math: false
 image:
   path: /assets/images/finance/cover.png
+  alt: "Database Write Methods for Algorithmic Trading Systems"
 ---
 
 A comprehensive research summary on database write methods for algorithmic trading systems — from stored procedures to event sourcing, with performance benchmarks and decision matrices.

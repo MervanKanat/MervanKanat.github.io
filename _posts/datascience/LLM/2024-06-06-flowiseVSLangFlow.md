@@ -7,6 +7,7 @@ tags:
 
 image:
    path: /assets/images/flowise-vs-langflow.png
+   alt: "Flowise vs LangFlow"
 ---
 
 ## Comparison Table

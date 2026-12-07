@@ -10,6 +10,7 @@ tags:
 math: true
 image:
   path: /assets/images/birds/toughBirds.png
+  alt: "Tough Birds Game: A Flight into Game Development"
   
 ---
 
@@ -17,9 +18,9 @@ image:
 
 ![Game Explanation](/assets/images/birds/1.png)
 
-![Second Image Description](/assets/images/birds/2.png)
+![Tough Wing game controls screen: launch, stop and quit keys](/assets/images/birds/2.png)
 
-![Third Image Description](/assets/images/birds/3.png)
+![Tough Wing game delete-player confirmation dialog](/assets/images/birds/3.png)
 
 
 ## Embark on the Tough Wing Adventure

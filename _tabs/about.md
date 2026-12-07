@@ -6,6 +6,8 @@ order: 4
 
 <div style="text-align: center; padding: 50px 0;">
 
+<img src="/assets/images/mervan-kanat.jpg" alt="Mervan Kanat" width="240" height="240" style="border-radius: 50%;">
+
 <pre style="font-family: monospace; font-size: 14px; line-height: 1.2; display: inline-block; text-align: left;">
          /|      __
         / |   ,-~ /

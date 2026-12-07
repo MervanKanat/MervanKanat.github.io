@@ -13,6 +13,7 @@ tags:
 math: true
 image:
   path: /assets/images/xops/cover.png
+  alt: "Which ’Ops’ Should Be in Your Toolbox in 2026?"
 ---
 
 DevOps, MLOps, AIOps, LLMOps, DataOps, FinOps, LiveOps, SecOps... A new "Ops" seems to spawn every few months. As Cameron Rimington put it: "The number of Ops methodologies has reached an absurd point — a new one appears every few months."

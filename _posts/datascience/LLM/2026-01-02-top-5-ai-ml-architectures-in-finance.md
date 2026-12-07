@@ -12,6 +12,7 @@ tags:
 math: true
 image:
   path: /assets/images/financeai/cover.png
+  alt: "Top 5 Most Fascinating AI/ML Architectures in Finance"
 ---
 
 Let me compile the 5 most interesting and real-world implemented AI/ML architectures in finance.

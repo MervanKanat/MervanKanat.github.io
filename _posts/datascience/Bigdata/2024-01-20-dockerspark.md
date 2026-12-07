@@ -11,6 +11,7 @@ tags:
 image:
  
   path: /assets/images/docker.png
+  alt: "Using Docker and PySpark in Jupyter Notebook"
 
 ---
 
@@ -47,8 +48,8 @@ Stay tuned for the following sections where we'll dive into the specific steps t
  ```docker
 docker pull jupyter/all-spark-notebook
  ```
- ![All spark (Docker Hub Link)](/assets/images/clickhere.png) 
-  ![All spark (Docker Hub Link)](/assets/images/rundocker.png) 
+ ![Docker Desktop: open the optional settings for the all-spark-notebook container](/assets/images/clickhere.png) 
+  ![Docker Desktop container settings: name, port 8888 and a mounted work folder](/assets/images/rundocker.png) 
 ## Run the Docker Container
 
 Once the image is ready, you can begin the process of running your Docker container with the following steps:

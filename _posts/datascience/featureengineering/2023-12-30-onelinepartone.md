@@ -9,6 +9,7 @@ tags:
 image:
  
   path: /assets/images/mostcommen.png
+  alt: "Python One-Liners for Efficient Data Science: Part 1"
 
 ---
 

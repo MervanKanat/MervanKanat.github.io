@@ -12,6 +12,7 @@ tags:
 math: true
 image:
   path: /assets/images/llmagent/cover.png
+  alt: "Top 15 Concepts You Should Know in the LLM Agent World"
 ---
 
 LLM Agents are no longer just chatbots — they're systems that take real-world actions, make plans, and learn. Here are the 15 fundamental concepts you need to know in this world.

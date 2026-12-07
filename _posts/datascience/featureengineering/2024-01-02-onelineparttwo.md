@@ -10,6 +10,7 @@ tags:
 image:
  
   path: /assets/images/mostcommenblack.png
+  alt: "Python One-Liners for Efficient Data Science: Part 2"
 ---
 
 
